@@ -3,7 +3,7 @@
 
   Data is 100% synthetic and static, so answers are stable. Every answer was
   verified twice on 2026-10-30: (1) independently, by SQL over
-  users.anna_fernandez.synthetic_cases / facility_map or by the rule logic, and
+  users.<your-schema>.synthetic_cases / facility_map or by the rule logic, and
   (2) by solving the question through the MCP tools themselves.
   Coverage: 5 x ask_vcare_case_data, 2 x get_consult_pathway_checklist,
   3 x flag_high_risk_case. All read-only.
