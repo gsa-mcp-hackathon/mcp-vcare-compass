@@ -31,7 +31,7 @@ Security researchers shall:
 
 ## Hackathon note
 
-MCP servers built from this template expose their `/mcp` endpoint **without authentication** by default (matching the public-data pilot posture). This is acceptable for a hackathon over public data. Before any non-hackathon use, front the endpoint with authentication and review your agency's ATO requirements. Never commit secrets — keep API keys in environment variables / `.env` (git-ignored), not in source.
+MCP servers built from this template expose their /mcp endpoint without authentication by default. The deployed VCARE CC Compass app differs: it runs as a Databricks App behind workspace single sign-on (OAuth), and unauthenticated requests are redirected to sign-in (verified Nov 29, 2026). All data are synthetic. Before any non-hackathon use, the server would still need an authority-to-operate review. Never commit secrets; keep credentials in environment variables or Unity Catalog secrets, not in source.
 
 The starter HTTP helper uses a fixed API origin, rejects absolute or escaping paths,
 disables redirects and environment proxies, and sanitizes upstream failures. Do not

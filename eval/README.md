@@ -1,5 +1,7 @@
 # Evaluations (stub)
 
+Status for VCARE CC Compass: the evaluations here run as MLflow GenAI evaluation notebooks in Databricks (see eval/live/ and eval/inprocess/). Only the dataset registry is under eval/phoenix/. The Phoenix harness described below is template text and is not part of this project.
+
 This template does **not** include an evaluation harness — but building one is
 the single best way to know whether your MCP server actually works well.
 
