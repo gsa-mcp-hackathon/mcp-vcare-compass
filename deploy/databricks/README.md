@@ -31,12 +31,12 @@ resources (App > Edit > App resources, or `databricks apps update`):
 
 | Resource key | Type | Permission | Value |
 |---|---|---|---|
-| `genie-space` | Genie space | CAN RUN | Healthcare Risk and Coordination Analysis (`01f1d47843d015a58a851ae41d4c422f`) |
-| `sql-warehouse` | SQL warehouse | CAN USE | The Genie space's warehouse (`50d2bd4ddf65e0f5`) |
+| `genie-space` | Genie space | CAN RUN | Healthcare Risk and Coordination Analysis (`<genie-space-id>`) |
+| `sql-warehouse` | SQL warehouse | CAN USE | The Genie space's warehouse (<warehouse-id>) |
 
 The Genie space runs queries as the caller, so also grant the app service
 principal `USE CATALOG` / `USE SCHEMA` and `SELECT` on the tables the space
-uses (`users.anna_fernandez.synthetic_cases`, `users.anna_fernandez.facility_map`).
+uses (`users.<your-schema>.synthetic_cases`, `users.<your-schema>.facility_map`).
 Without these, the tool returns a status of `ERROR` with the permission message;
 the other two tools are unaffected.
 
