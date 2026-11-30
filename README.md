@@ -27,12 +27,25 @@ All three tools are read-only.
 
 ## Evaluation
 
-We tested the server with 10 gold-standard questions, scored automatically by an AI judge (LLM-as-judge).
+We tested the server with two sets of gold-standard questions, scored automatically by an AI judge (LLM-as-judge, MLflow Correctness).
+
+First set (10 questions):
 
 * Right tool chosen: 10 out of 10 in every run.
-* Answers judged correct: 10 out of 10 on Oct 30 and Nov 3; 5 to 6 out of 10 after the Nov 9 to 10 data update. *(to be updated after the next run)*
+* Answers judged correct: 10 out of 10 on Oct 30 and Nov 3; 5 to 6 out of 10 after the Nov 9 to 10 data update (6 out of 10 on Nov 19). The answer keys were stale after the data update.
+
+Second set (11 questions, run Nov 29, agent databricks-claude-sonnet-4-5 at temperature 0):
+
+* Right tool chosen: 11 out of 11.
+* Exact answers: 8 out of 11. Judged correct: 7 out of 11. Checklist and screening questions: 5 out of 5.
+* Four misses, all disclosed in [eval/](eval/): Q2 (grader limit), Q4 (counted "None" as a value), Q5 (27 deaths reported against 21 flagged), and Q6 (did not say the data were unavailable). The answer keys for this set were written after the failures, and the Genie space was not tuned before submission.
 
 Details are in [eval/](eval/).
+
+## More analysis
+
+* Care Coordination Alignment (synthetic data): see [docs/care-coordination-alignment.md](docs/care-coordination-alignment.md).
+
 
 ## License
 
