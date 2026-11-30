@@ -10,7 +10,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://vcare-pathway-checklist-7474654188777746.aws.databricksapps.com/mcp"
+      "url": "https://vcare-pathway-checklist-<workspace-id>.aws.databricksapps.com/mcp"
     }
   ]
 }
