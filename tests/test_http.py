@@ -11,7 +11,7 @@ from mcp_vcare_compass import __version__
 from mcp_vcare_compass.app import HTTP_OPTIONS, mcp
 
 # A Databricks Apps host name: the proxy forwards requests with this Host.
-APP_HOST = "vcare-pathway-checklist-7474654188777746.aws.databricksapps.com"
+APP_HOST = "vcare-pathway-checklist-example.aws.databricksapps.com"
 MCP_HEADERS = {
     "Host": APP_HOST,
     "Content-Type": "application/json",
