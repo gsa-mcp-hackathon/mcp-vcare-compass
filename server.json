@@ -3,7 +3,7 @@
   "name": "io.github.AnnaLizaV21/mcp-vcare-compass",
   "description": "VA Community Care consult review: pathway checklist, case screening, Genie Q&A (synthetic data)",
   "repository": {
-    "url": "https://github.com/AnnaLizaV21/mcp-vcare-compass",
+    "url": "https://github.com/gsa-mcp-hackathon/mcp-vcare-compass",
     "source": "github"
   },
   "version": "0.5.0",
